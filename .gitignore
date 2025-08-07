@@ -1,0 +1,45 @@
+﻿# Ignore Visual Studio temporary files, build results, and
+# user-specific files
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# User-specific files (MonoDevelop/Xamarin Studio)
+*.userprefs
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+build/
+bld/
+[Bb]in/
+[Oo]bj/
+
+# VS Code
+.vscode/
+
+# Rider
+.idea/
+
+# Windows App SDK local install artifacts
+*.msix
+*.msixupload
+*.appx
+*.appxsym
+*.appxupload
+
+# Windows Installer files
+*.msi
+*.cab
+
+# Others
+*.log
+
+# Visual Studio working folder
+.vs/

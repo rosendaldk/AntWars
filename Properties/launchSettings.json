@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Myrekrig (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "Myrekrig (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}

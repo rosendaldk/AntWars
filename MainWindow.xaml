@@ -1,0 +1,14 @@
+<Window
+    x:Class="Myrekrig.MainWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:Myrekrig"
+    Title="Myrekrig">
+
+    <Image x:Name="PixelSurface" Stretch="None" HorizontalAlignment="Left" VerticalAlignment="Top">
+        <Image.RenderTransform>
+            <ScaleTransform ScaleX="4" ScaleY="4" />
+        </Image.RenderTransform>
+    </Image>
+
+</Window>
